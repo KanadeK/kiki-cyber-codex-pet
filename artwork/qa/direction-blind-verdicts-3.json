@@ -1,0 +1,18 @@
+{
+  "pairs": [
+    {"pair": "horizontal-1", "A": "screen-right", "B": "screen-left", "reason": "A's pupils sit right of eye center; B's sit left."},
+    {"pair": "horizontal-2", "A": "screen-right", "B": "screen-left", "reason": "Both pupils are visibly displaced rightward in A and leftward in B."},
+    {"pair": "horizontal-3", "A": "screen-left", "B": "screen-right", "reason": "A's pupils hug the left side of the eye whites; B's hug the right."},
+    {"pair": "horizontal-4", "A": "screen-right", "B": "screen-left", "reason": "Strong opposite pupil offsets: right in A, left in B."},
+    {"pair": "horizontal-5", "A": "screen-right", "B": "screen-left", "reason": "The paired pupils sit rightward in A and leftward in B."},
+    {"pair": "horizontal-6", "A": "screen-left", "B": "screen-right", "reason": "A's pupils are left of center while B's are right of center."},
+    {"pair": "horizontal-7", "A": "screen-left", "B": "screen-right", "reason": "The pupils show a smaller but readable left offset in A and right offset in B."},
+    {"pair": "vertical-1", "A": "up", "B": "down", "reason": "A's pupils sit high in the eye whites; B's sit low."},
+    {"pair": "vertical-2", "A": "down", "B": "up", "reason": "The pupils are low in A and high in B."},
+    {"pair": "vertical-3", "A": "down", "B": "up", "reason": "Both pupils sit below eye center in A and above it in B."},
+    {"pair": "vertical-4", "A": "down", "B": "up", "reason": "A shows a readable lower pupil placement; B shows an upper placement."},
+    {"pair": "vertical-5", "A": "down", "B": "up", "reason": "A's pupils are near the lower eye edges; B's are near the upper edges."},
+    {"pair": "vertical-6", "A": "up", "B": "down", "reason": "The pupils sit high in A and low in B."},
+    {"pair": "vertical-7", "A": "up", "B": "down", "reason": "A has a subtle but readable upper pupil offset; B has a lower offset."}
+  ]
+}

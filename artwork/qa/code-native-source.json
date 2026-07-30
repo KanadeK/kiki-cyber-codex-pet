@@ -1,0 +1,156 @@
+{
+  "cell": {
+    "height": 208,
+    "width": 192
+  },
+  "character": "Kiki the Cyber Squirrel",
+  "chromaKey": "#00FF00",
+  "designer": "Tyson Tan",
+  "generatorVersion": 1,
+  "license": "CC-BY-SA-4.0",
+  "lookDirections": [
+    0.0,
+    22.5,
+    45.0,
+    67.5,
+    90.0,
+    112.5,
+    135.0,
+    157.5,
+    180.0,
+    202.5,
+    225.0,
+    247.5,
+    270.0,
+    292.5,
+    315.0,
+    337.5
+  ],
+  "officialDesignSource": "https://krita.org/en/about/mascot/",
+  "outputs": {
+    "decoded/base.png": {
+      "bytes": 29036,
+      "sha256": "0e55eab777537a6407ec89a555dfa534143b6190cf4eb8bc5fceaa2104aace54"
+    },
+    "decoded/failed.png": {
+      "bytes": 189725,
+      "sha256": "c1431abc38440c90708a2a48ed26a48a0a46907dd31e2ef3ad263506c1d1b913"
+    },
+    "decoded/idle.png": {
+      "bytes": 74946,
+      "sha256": "4cafcab65a72847cc9b2018c41ed3f6fb5e99fa267ddc8fbc47027f07ad61cfc"
+    },
+    "decoded/jumping.png": {
+      "bytes": 90798,
+      "sha256": "fb09133e803987a8b24f19231d293c7b63f9a2eac4523c04632240748cec07d6"
+    },
+    "decoded/look-cardinals.png": {
+      "bytes": 78072,
+      "sha256": "c7ac0083c07df0d5d563f6dea2537ce1b6e3ee411e45b8485cc4b995d07d9049"
+    },
+    "decoded/look-row-10.png": {
+      "bytes": 131754,
+      "sha256": "7bd00078eeb0228b2f06f4016d79f8cfd611ca9b9b0117200a9c96f6b5b5dec6"
+    },
+    "decoded/look-row-9.png": {
+      "bytes": 128882,
+      "sha256": "6769e1b7cebc84be0f283ff5cbbd9307fc0a9b2575dfa28a520db188afe39137"
+    },
+    "decoded/review.png": {
+      "bytes": 84073,
+      "sha256": "b4a4010c7eb049a8fe8eb7f2ad9693e8f70f09641da346ff59ab7f832960f9ae"
+    },
+    "decoded/running-left.png": {
+      "bytes": 108757,
+      "sha256": "d7c2ed8dc5843b12d72cdbc4ea934da480880b60de9800a8822263ededf688a3"
+    },
+    "decoded/running-right.png": {
+      "bytes": 103024,
+      "sha256": "4de6588bfec2605ba95e044ad8f0fc46850347ae7bb61f9ff145218fc9f7f0dd"
+    },
+    "decoded/running.png": {
+      "bytes": 71206,
+      "sha256": "36db177aff07c6094cc0e0232f24f10c622e5210746a52731c14d0740e6fd3f4"
+    },
+    "decoded/waiting.png": {
+      "bytes": 74289,
+      "sha256": "d8d2d0bef17554bf03f6ca0e1c5c19b0100a8fde50fb0e0d8861999a95544413"
+    },
+    "decoded/waving.png": {
+      "bytes": 51509,
+      "sha256": "56197082cc79ff66254b7edfffc61a70d0fe199a844d1ad30a37f2f3127cbc71"
+    },
+    "references/canonical-base.png": {
+      "bytes": 29036,
+      "sha256": "0e55eab777537a6407ec89a555dfa534143b6190cf4eb8bc5fceaa2104aace54"
+    }
+  },
+  "poseExamples": {
+    "idle": {
+      "arm_left": -8,
+      "arm_right": 8,
+      "bend_left": 4,
+      "bend_right": -4,
+      "blink": 0,
+      "body_y": -0.0,
+      "ear_drop": 0,
+      "gaze_x": 0.0,
+      "gaze_y": 0,
+      "head_dx": 0,
+      "head_dy": 0,
+      "leg_left": -4,
+      "leg_right": 4,
+      "mouth": "smile",
+      "tail_follows_body": false,
+      "tail_sway": 0.0
+    },
+    "look090": {
+      "arm_left": -10.0,
+      "arm_right": 6.0,
+      "bend_left": 4,
+      "bend_right": -4,
+      "blink": 0,
+      "body_y": 0,
+      "ear_drop": 9.184850993605148e-17,
+      "gaze_x": 4.2,
+      "gaze_y": -2.4492935982947064e-16,
+      "head_dx": 2.8,
+      "head_dy": -1.3471114790620887e-16,
+      "leg_left": -4,
+      "leg_right": 4,
+      "mouth": "focus",
+      "tail_follows_body": false,
+      "tail_sway": -2.0
+    },
+    "look270": {
+      "arm_left": -6.0,
+      "arm_right": 10.0,
+      "bend_left": 4,
+      "bend_right": -4,
+      "blink": 0,
+      "body_y": 0,
+      "ear_drop": 0.0,
+      "gaze_x": -4.2,
+      "gaze_y": 7.347880794884119e-16,
+      "head_dx": -2.8,
+      "head_dy": 4.0413344371862655e-16,
+      "leg_left": -4,
+      "leg_right": 4,
+      "mouth": "focus",
+      "tail_follows_body": false,
+      "tail_sway": 2.0
+    }
+  },
+  "schemaVersion": 1,
+  "states": {
+    "failed": 8,
+    "idle": 6,
+    "jumping": 5,
+    "review": 6,
+    "running": 6,
+    "running-left": 8,
+    "running-right": 8,
+    "waiting": 6,
+    "waving": 4
+  }
+}

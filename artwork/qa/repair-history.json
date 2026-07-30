@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "repairs": [
+    {
+      "row": 4,
+      "state": "jumping",
+      "initialVerdict": "fail",
+      "initialReason": "The body appeared effectively fixed and read as alternating leg poses rather than a vertical jump.",
+      "firstRepairVerdict": "fail",
+      "firstRepairReason": "The elevated apex was readable, but the anticipation and landing poses remained too similar.",
+      "acceptedRepair": [
+        "lowered the anticipation center of gravity",
+        "made the anticipation knees wider and more visibly bent",
+        "raised both arms at the apex",
+        "separated the upright planted landing from the crouch",
+        "used reviewed stable-slot extraction to preserve absolute vertical displacement"
+      ],
+      "finalVerdict": "pass",
+      "finalReason": "Five complete poses read as crouch, takeoff, elevated apex, descent, and planted landing at normal pet size."
+    }
+  ]
+}

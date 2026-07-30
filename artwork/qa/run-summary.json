@@ -1,0 +1,16 @@
+{
+  "ok": true,
+  "spriteVersionNumber": 2,
+  "spritesheet": "final/spritesheet-extended.webp",
+  "validation": "final/validation-extended.json",
+  "chromaDespill": "qa/chroma-despill-extended.json",
+  "contactSheet": "qa/contact-sheet-extended.png",
+  "directionSheet": "qa/look-directions.png",
+  "directionSemantics": "qa/direction-semantics.json",
+  "blindDirectionValidation": "qa/direction-blind-validation.json",
+  "continuity": "qa/look-continuity.json",
+  "frameReview": "qa/review.json",
+  "finalVisualReview": "qa/final-visual-qa.json",
+  "repairHistory": "qa/repair-history.json",
+  "package": "pet"
+}

@@ -1,0 +1,977 @@
+{
+  "ok": true,
+  "frames_root": "D:\\\u6211\u7684\\GitHub\\kiki-cyber-codex-pet\\work\\hatch-kiki\\frames-final",
+  "states": [
+    "idle",
+    "running-right",
+    "running-left",
+    "waving",
+    "jumping",
+    "failed",
+    "waiting",
+    "running",
+    "review"
+  ],
+  "errors": [],
+  "warnings": [
+    "jumping used extraction method stable-slots; component extraction is preferred"
+  ],
+  "rows": [
+    {
+      "state": "idle",
+      "expected_frames": 6,
+      "actual_frames": 6,
+      "extraction_method": null,
+      "ok": true,
+      "errors": [],
+      "warnings": [],
+      "frames": [
+        {
+          "index": 0,
+          "file": "D:\\\u6211\u7684\\GitHub\\kiki-cyber-codex-pet\\work\\hatch-kiki\\frames-final\\idle\\00.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 15792,
+          "bbox": [
+            35,
+            15,
+            157,
+            193
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 188
+        },
+        {
+          "index": 1,
+          "file": "D:\\\u6211\u7684\\GitHub\\kiki-cyber-codex-pet\\work\\hatch-kiki\\frames-final\\idle\\01.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 15861,
+          "bbox": [
+            34,
+            15,
+            157,
+            193
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 180
+        },
+        {
+          "index": 2,
+          "file": "D:\\\u6211\u7684\\GitHub\\kiki-cyber-codex-pet\\work\\hatch-kiki\\frames-final\\idle\\02.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 15861,
+          "bbox": [
+            34,
+            15,
+            157,
+            193
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 180
+        },
+        {
+          "index": 3,
+          "file": "D:\\\u6211\u7684\\GitHub\\kiki-cyber-codex-pet\\work\\hatch-kiki\\frames-final\\idle\\03.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 15792,
+          "bbox": [
+            35,
+            15,
+            157,
+            193
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 188
+        },
+        {
+          "index": 4,
+          "file": "D:\\\u6211\u7684\\GitHub\\kiki-cyber-codex-pet\\work\\hatch-kiki\\frames-final\\idle\\04.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 15685,
+          "bbox": [
+            35,
+            15,
+            156,
+            193
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 198
+        },
+        {
+          "index": 5,
+          "file": "D:\\\u6211\u7684\\GitHub\\kiki-cyber-codex-pet\\work\\hatch-kiki\\frames-final\\idle\\05.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 15685,
+          "bbox": [
+            35,
+            15,
+            156,
+            193
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 198
+        }
+      ]
+    },
+    {
+      "state": "running-right",
+      "expected_frames": 8,
+      "actual_frames": 8,
+      "extraction_method": null,
+      "ok": true,
+      "errors": [],
+      "warnings": [],
+      "frames": [
+        {
+          "index": 0,
+          "file": "D:\\\u6211\u7684\\GitHub\\kiki-cyber-codex-pet\\work\\hatch-kiki\\frames-final\\running-right\\00.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 15245,
+          "bbox": [
+            37,
+            15,
+            154,
+            193
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 155
+        },
+        {
+          "index": 1,
+          "file": "D:\\\u6211\u7684\\GitHub\\kiki-cyber-codex-pet\\work\\hatch-kiki\\frames-final\\running-right\\01.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 14722,
+          "bbox": [
+            37,
+            15,
+            154,
+            192
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 160
+        },
+        {
+          "index": 2,
+          "file": "D:\\\u6211\u7684\\GitHub\\kiki-cyber-codex-pet\\work\\hatch-kiki\\frames-final\\running-right\\02.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 14642,
+          "bbox": [
+            36,
+            16,
+            156,
+            191
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 138
+        },
+        {
+          "index": 3,
+          "file": "D:\\\u6211\u7684\\GitHub\\kiki-cyber-codex-pet\\work\\hatch-kiki\\frames-final\\running-right\\03.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 14722,
+          "bbox": [
+            37,
+            15,
+            154,
+            192
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 160
+        },
+        {
+          "index": 4,
+          "file": "D:\\\u6211\u7684\\GitHub\\kiki-cyber-codex-pet\\work\\hatch-kiki\\frames-final\\running-right\\04.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 15244,
+          "bbox": [
+            37,
+            15,
+            154,
+            193
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 153
+        },
+        {
+          "index": 5,
+          "file": "D:\\\u6211\u7684\\GitHub\\kiki-cyber-codex-pet\\work\\hatch-kiki\\frames-final\\running-right\\05.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 15117,
+          "bbox": [
+            36,
+            16,
+            156,
+            191
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 165
+        },
+        {
+          "index": 6,
+          "file": "D:\\\u6211\u7684\\GitHub\\kiki-cyber-codex-pet\\work\\hatch-kiki\\frames-final\\running-right\\06.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 15035,
+          "bbox": [
+            32,
+            18,
+            159,
+            189
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 177
+        },
+        {
+          "index": 7,
+          "file": "D:\\\u6211\u7684\\GitHub\\kiki-cyber-codex-pet\\work\\hatch-kiki\\frames-final\\running-right\\07.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 15117,
+          "bbox": [
+            36,
+            16,
+            156,
+            191
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 165
+        }
+      ]
+    },
+    {
+      "state": "running-left",
+      "expected_frames": 8,
+      "actual_frames": 8,
+      "extraction_method": null,
+      "ok": true,
+      "errors": [],
+      "warnings": [],
+      "frames": [
+        {
+          "index": 0,
+          "file": "D:\\\u6211\u7684\\GitHub\\kiki-cyber-codex-pet\\work\\hatch-kiki\\frames-final\\running-left\\00.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 15959,
+          "bbox": [
+            32,
+            15,
+            160,
+            193
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 157
+        },
+        {
+          "index": 1,
+          "file": "D:\\\u6211\u7684\\GitHub\\kiki-cyber-codex-pet\\work\\hatch-kiki\\frames-final\\running-left\\01.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 15676,
+          "bbox": [
+            33,
+            15,
+            159,
+            192
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 172
+        },
+        {
+          "index": 2,
+          "file": "D:\\\u6211\u7684\\GitHub\\kiki-cyber-codex-pet\\work\\hatch-kiki\\frames-final\\running-left\\02.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 15510,
+          "bbox": [
+            33,
+            16,
+            159,
+            191
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 181
+        },
+        {
+          "index": 3,
+          "file": "D:\\\u6211\u7684\\GitHub\\kiki-cyber-codex-pet\\work\\hatch-kiki\\frames-final\\running-left\\03.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 15676,
+          "bbox": [
+            33,
+            15,
+            159,
+            192
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 172
+        },
+        {
+          "index": 4,
+          "file": "D:\\\u6211\u7684\\GitHub\\kiki-cyber-codex-pet\\work\\hatch-kiki\\frames-final\\running-left\\04.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 15961,
+          "bbox": [
+            32,
+            15,
+            160,
+            193
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 158
+        },
+        {
+          "index": 5,
+          "file": "D:\\\u6211\u7684\\GitHub\\kiki-cyber-codex-pet\\work\\hatch-kiki\\frames-final\\running-left\\05.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 15835,
+          "bbox": [
+            31,
+            16,
+            160,
+            191
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 179
+        },
+        {
+          "index": 6,
+          "file": "D:\\\u6211\u7684\\GitHub\\kiki-cyber-codex-pet\\work\\hatch-kiki\\frames-final\\running-left\\06.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 16003,
+          "bbox": [
+            31,
+            18,
+            161,
+            189
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 156
+        },
+        {
+          "index": 7,
+          "file": "D:\\\u6211\u7684\\GitHub\\kiki-cyber-codex-pet\\work\\hatch-kiki\\frames-final\\running-left\\07.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 15835,
+          "bbox": [
+            31,
+            16,
+            160,
+            191
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 179
+        }
+      ]
+    },
+    {
+      "state": "waving",
+      "expected_frames": 4,
+      "actual_frames": 4,
+      "extraction_method": null,
+      "ok": true,
+      "errors": [],
+      "warnings": [],
+      "frames": [
+        {
+          "index": 0,
+          "file": "D:\\\u6211\u7684\\GitHub\\kiki-cyber-codex-pet\\work\\hatch-kiki\\frames-final\\waving\\00.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 15748,
+          "bbox": [
+            35,
+            15,
+            156,
+            193
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 184
+        },
+        {
+          "index": 1,
+          "file": "D:\\\u6211\u7684\\GitHub\\kiki-cyber-codex-pet\\work\\hatch-kiki\\frames-final\\waving\\01.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 16045,
+          "bbox": [
+            34,
+            15,
+            157,
+            193
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 192
+        },
+        {
+          "index": 2,
+          "file": "D:\\\u6211\u7684\\GitHub\\kiki-cyber-codex-pet\\work\\hatch-kiki\\frames-final\\waving\\02.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 15727,
+          "bbox": [
+            36,
+            15,
+            156,
+            193
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 186
+        },
+        {
+          "index": 3,
+          "file": "D:\\\u6211\u7684\\GitHub\\kiki-cyber-codex-pet\\work\\hatch-kiki\\frames-final\\waving\\03.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 15923,
+          "bbox": [
+            35,
+            15,
+            157,
+            193
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 190
+        }
+      ]
+    },
+    {
+      "state": "jumping",
+      "expected_frames": 5,
+      "actual_frames": 5,
+      "extraction_method": "stable-slots",
+      "ok": true,
+      "errors": [],
+      "warnings": [
+        "jumping used extraction method stable-slots; component extraction is preferred"
+      ],
+      "frames": [
+        {
+          "index": 0,
+          "file": "D:\\\u6211\u7684\\GitHub\\kiki-cyber-codex-pet\\work\\hatch-kiki\\frames-final\\jumping\\00.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 15760,
+          "bbox": [
+            26,
+            32,
+            165,
+            201
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 179
+        },
+        {
+          "index": 1,
+          "file": "D:\\\u6211\u7684\\GitHub\\kiki-cyber-codex-pet\\work\\hatch-kiki\\frames-final\\jumping\\01.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 15878,
+          "bbox": [
+            26,
+            19,
+            166,
+            197
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 177
+        },
+        {
+          "index": 2,
+          "file": "D:\\\u6211\u7684\\GitHub\\kiki-cyber-codex-pet\\work\\hatch-kiki\\frames-final\\jumping\\02.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 15517,
+          "bbox": [
+            28,
+            10,
+            163,
+            186
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 151
+        },
+        {
+          "index": 3,
+          "file": "D:\\\u6211\u7684\\GitHub\\kiki-cyber-codex-pet\\work\\hatch-kiki\\frames-final\\jumping\\03.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 15842,
+          "bbox": [
+            26,
+            18,
+            165,
+            195
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 163
+        },
+        {
+          "index": 4,
+          "file": "D:\\\u6211\u7684\\GitHub\\kiki-cyber-codex-pet\\work\\hatch-kiki\\frames-final\\jumping\\04.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 15703,
+          "bbox": [
+            35,
+            26,
+            157,
+            201
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 152
+        }
+      ]
+    },
+    {
+      "state": "failed",
+      "expected_frames": 8,
+      "actual_frames": 8,
+      "extraction_method": null,
+      "ok": true,
+      "errors": [],
+      "warnings": [],
+      "frames": [
+        {
+          "index": 0,
+          "file": "D:\\\u6211\u7684\\GitHub\\kiki-cyber-codex-pet\\work\\hatch-kiki\\frames-final\\failed\\00.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 15815,
+          "bbox": [
+            35,
+            15,
+            157,
+            193
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 188
+        },
+        {
+          "index": 1,
+          "file": "D:\\\u6211\u7684\\GitHub\\kiki-cyber-codex-pet\\work\\hatch-kiki\\frames-final\\failed\\01.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 15721,
+          "bbox": [
+            35,
+            15,
+            156,
+            192
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 169
+        },
+        {
+          "index": 2,
+          "file": "D:\\\u6211\u7684\\GitHub\\kiki-cyber-codex-pet\\work\\hatch-kiki\\frames-final\\failed\\02.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 15685,
+          "bbox": [
+            35,
+            16,
+            157,
+            191
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 179
+        },
+        {
+          "index": 3,
+          "file": "D:\\\u6211\u7684\\GitHub\\kiki-cyber-codex-pet\\work\\hatch-kiki\\frames-final\\failed\\03.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 15572,
+          "bbox": [
+            35,
+            16,
+            157,
+            191
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 144
+        },
+        {
+          "index": 4,
+          "file": "D:\\\u6211\u7684\\GitHub\\kiki-cyber-codex-pet\\work\\hatch-kiki\\frames-final\\failed\\04.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 15485,
+          "bbox": [
+            34,
+            16,
+            157,
+            191
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 151
+        },
+        {
+          "index": 5,
+          "file": "D:\\\u6211\u7684\\GitHub\\kiki-cyber-codex-pet\\work\\hatch-kiki\\frames-final\\failed\\05.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 15399,
+          "bbox": [
+            33,
+            16,
+            158,
+            191
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 162
+        },
+        {
+          "index": 6,
+          "file": "D:\\\u6211\u7684\\GitHub\\kiki-cyber-codex-pet\\work\\hatch-kiki\\frames-final\\failed\\06.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 15279,
+          "bbox": [
+            33,
+            16,
+            158,
+            191
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 139
+        },
+        {
+          "index": 7,
+          "file": "D:\\\u6211\u7684\\GitHub\\kiki-cyber-codex-pet\\work\\hatch-kiki\\frames-final\\failed\\07.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 15141,
+          "bbox": [
+            33,
+            16,
+            159,
+            191
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 122
+        }
+      ]
+    },
+    {
+      "state": "waiting",
+      "expected_frames": 6,
+      "actual_frames": 6,
+      "extraction_method": null,
+      "ok": true,
+      "errors": [],
+      "warnings": [],
+      "frames": [
+        {
+          "index": 0,
+          "file": "D:\\\u6211\u7684\\GitHub\\kiki-cyber-codex-pet\\work\\hatch-kiki\\frames-final\\waiting\\00.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 15506,
+          "bbox": [
+            35,
+            15,
+            157,
+            193
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 188
+        },
+        {
+          "index": 1,
+          "file": "D:\\\u6211\u7684\\GitHub\\kiki-cyber-codex-pet\\work\\hatch-kiki\\frames-final\\waiting\\01.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 15596,
+          "bbox": [
+            34,
+            15,
+            158,
+            193
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 197
+        },
+        {
+          "index": 2,
+          "file": "D:\\\u6211\u7684\\GitHub\\kiki-cyber-codex-pet\\work\\hatch-kiki\\frames-final\\waiting\\02.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 15596,
+          "bbox": [
+            34,
+            15,
+            158,
+            193
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 197
+        },
+        {
+          "index": 3,
+          "file": "D:\\\u6211\u7684\\GitHub\\kiki-cyber-codex-pet\\work\\hatch-kiki\\frames-final\\waiting\\03.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 15506,
+          "bbox": [
+            35,
+            15,
+            157,
+            193
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 188
+        },
+        {
+          "index": 4,
+          "file": "D:\\\u6211\u7684\\GitHub\\kiki-cyber-codex-pet\\work\\hatch-kiki\\frames-final\\waiting\\04.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 15378,
+          "bbox": [
+            35,
+            15,
+            156,
+            193
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 190
+        },
+        {
+          "index": 5,
+          "file": "D:\\\u6211\u7684\\GitHub\\kiki-cyber-codex-pet\\work\\hatch-kiki\\frames-final\\waiting\\05.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 15378,
+          "bbox": [
+            35,
+            15,
+            156,
+            193
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 190
+        }
+      ]
+    },
+    {
+      "state": "running",
+      "expected_frames": 6,
+      "actual_frames": 6,
+      "extraction_method": null,
+      "ok": true,
+      "errors": [],
+      "warnings": [],
+      "frames": [
+        {
+          "index": 0,
+          "file": "D:\\\u6211\u7684\\GitHub\\kiki-cyber-codex-pet\\work\\hatch-kiki\\frames-final\\running\\00.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 15480,
+          "bbox": [
+            35,
+            15,
+            157,
+            193
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 189
+        },
+        {
+          "index": 1,
+          "file": "D:\\\u6211\u7684\\GitHub\\kiki-cyber-codex-pet\\work\\hatch-kiki\\frames-final\\running\\01.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 15447,
+          "bbox": [
+            36,
+            15,
+            156,
+            193
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 189
+        },
+        {
+          "index": 2,
+          "file": "D:\\\u6211\u7684\\GitHub\\kiki-cyber-codex-pet\\work\\hatch-kiki\\frames-final\\running\\02.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 15296,
+          "bbox": [
+            36,
+            15,
+            156,
+            193
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 188
+        },
+        {
+          "index": 3,
+          "file": "D:\\\u6211\u7684\\GitHub\\kiki-cyber-codex-pet\\work\\hatch-kiki\\frames-final\\running\\03.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 15636,
+          "bbox": [
+            35,
+            15,
+            157,
+            193
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 190
+        },
+        {
+          "index": 4,
+          "file": "D:\\\u6211\u7684\\GitHub\\kiki-cyber-codex-pet\\work\\hatch-kiki\\frames-final\\running\\04.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 15588,
+          "bbox": [
+            34,
+            15,
+            158,
+            193
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 202
+        },
+        {
+          "index": 5,
+          "file": "D:\\\u6211\u7684\\GitHub\\kiki-cyber-codex-pet\\work\\hatch-kiki\\frames-final\\running\\05.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 15746,
+          "bbox": [
+            34,
+            15,
+            158,
+            193
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 203
+        }
+      ]
+    },
+    {
+      "state": "review",
+      "expected_frames": 6,
+      "actual_frames": 6,
+      "extraction_method": null,
+      "ok": true,
+      "errors": [],
+      "warnings": [],
+      "frames": [
+        {
+          "index": 0,
+          "file": "D:\\\u6211\u7684\\GitHub\\kiki-cyber-codex-pet\\work\\hatch-kiki\\frames-final\\review\\00.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 16337,
+          "bbox": [
+            28,
+            14,
+            164,
+            193
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 205
+        },
+        {
+          "index": 1,
+          "file": "D:\\\u6211\u7684\\GitHub\\kiki-cyber-codex-pet\\work\\hatch-kiki\\frames-final\\review\\01.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 16231,
+          "bbox": [
+            28,
+            14,
+            164,
+            193
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 203
+        },
+        {
+          "index": 2,
+          "file": "D:\\\u6211\u7684\\GitHub\\kiki-cyber-codex-pet\\work\\hatch-kiki\\frames-final\\review\\02.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 16105,
+          "bbox": [
+            28,
+            14,
+            163,
+            193
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 196
+        },
+        {
+          "index": 3,
+          "file": "D:\\\u6211\u7684\\GitHub\\kiki-cyber-codex-pet\\work\\hatch-kiki\\frames-final\\review\\03.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 15943,
+          "bbox": [
+            29,
+            14,
+            163,
+            193
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 203
+        },
+        {
+          "index": 4,
+          "file": "D:\\\u6211\u7684\\GitHub\\kiki-cyber-codex-pet\\work\\hatch-kiki\\frames-final\\review\\04.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 15861,
+          "bbox": [
+            29,
+            14,
+            162,
+            193
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 194
+        },
+        {
+          "index": 5,
+          "file": "D:\\\u6211\u7684\\GitHub\\kiki-cyber-codex-pet\\work\\hatch-kiki\\frames-final\\review\\05.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 16105,
+          "bbox": [
+            28,
+            14,
+            163,
+            193
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 196
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.coverage
+.pytest_cache/
+.venv/
+node_modules/
+dist/
+site/
+.DS_Store
+Thumbs.db
+
+# The hatch run contains generated prompts, strips, frames, and other working
+# material. Curated provenance and QA evidence are copied into artwork/.
+work/

@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="A real Codex v2 pet and offline animation lab for Kiki the Cyber Squirrel."
+    />
+    <title>Kiki Cyber Squirrel Pet Lab</title>
+    <link rel="icon" href="./favicon.svg?v=0.1.0" type="image/svg+xml" />
+    <link rel="stylesheet" href="./styles.css?v=0.1.0" />
+    <script type="module" src="./app.mjs?v=0.1.0"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#lab">Skip to the Pet Lab</a>
+    <header class="site-header">
+      <a class="wordmark" href="#top" aria-label="Kiki Pet Lab home">
+        <span class="wordmark-mark" aria-hidden="true">K</span>
+        <span>Kiki Pet Lab</span>
+      </a>
+      <nav aria-label="Primary navigation">
+        <a href="#lab">Lab</a>
+        <a href="#proof">Proof</a>
+        <a href="#install">Install</a>
+        <a href="https://github.com/KanadeK/kiki-cyber-codex-pet">GitHub</a>
+      </nav>
+      <button id="theme-button" class="utility-button" type="button" aria-pressed="false">
+        <span>Dark mode</span>
+      </button>
+    </header>
+
+    <main id="top">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow"><span>Codex pet v2</span> 16-direction gaze</p>
+          <h1 id="hero-title">A cyber squirrel who watches the work, not the clock.</h1>
+          <p class="hero-lede">
+            Kiki is Krita's real open mascot, adapted into an 88-cell Codex atlas.
+            Test every state, drive her gaze, inspect exact cells, then install the
+            same package you just verified.
+          </p>
+          <div class="hero-actions">
+            <a class="primary-action" href="#lab">Open the lab</a>
+            <a class="text-action" href="#install">Run local checks</a>
+          </div>
+          <dl class="hero-stats" aria-label="Pet format summary">
+            <div><dt>11</dt><dd>atlas rows</dd></div>
+            <div><dt>9</dt><dd>work states</dd></div>
+            <div><dt>16</dt><dd>look poses</dd></div>
+          </dl>
+        </div>
+        <aside class="signal-panel" aria-label="Project signal">
+          <p>OPEN CHARACTER</p>
+          <strong>Kiki the Cyber Squirrel</strong>
+          <span>Krita mascot by Tyson Tan</span>
+          <div class="signal-line" aria-hidden="true"></div>
+          <p>PACKAGE CONTRACT</p>
+          <strong>1536 × 2288</strong>
+          <span>8 columns, 11 rows, WebP alpha</span>
+        </aside>
+      </section>
+
+      <section id="lab" class="lab-shell" aria-labelledby="lab-title">
+        <div class="lab-heading">
+          <div>
+            <p class="eyebrow">Live package runtime</p>
+            <h2 id="lab-title">Animation workbench</h2>
+          </div>
+          <div class="lab-utilities">
+            <button id="pause-button" class="utility-button" type="button" aria-pressed="false">
+              <span>Pause</span>
+            </button>
+            <span class="shortcut-hint">Arrows look · 1 to 9 switch · Esc resets</span>
+          </div>
+        </div>
+
+        <div class="lab-grid">
+          <div class="viewport-column">
+            <div class="pet-viewport">
+              <div id="loading-state" class="loading-state" role="status">
+                <span class="loader" aria-hidden="true"></span>
+                Validating and decoding the atlas
+              </div>
+              <canvas
+                id="pet-canvas"
+                width="384"
+                height="416"
+                tabindex="0"
+                role="img"
+                aria-label="Interactive animation of Kiki the Cyber Squirrel"
+                hidden
+              ></canvas>
+              <div id="error-state" class="error-state" role="alert" hidden>
+                <strong>The package could not start.</strong>
+                <p><code>Unknown runtime error</code></p>
+                <p>Run <kbd>python scripts/petlab.py validate pet --strict</kbd>, then follow <code>docs/REPAIR.md</code>.</p>
+              </div>
+              <span class="viewport-axis axis-north">000°</span>
+              <span class="viewport-axis axis-east">090°</span>
+              <span class="viewport-axis axis-south">180°</span>
+              <span class="viewport-axis axis-west">270°</span>
+            </div>
+            <div class="pet-caption">
+              <div>
+                <p id="pet-name">Kiki Cyber Squirrel</p>
+                <span id="pet-description">Loading the package manifest</span>
+              </div>
+              <span class="format-badge">spriteVersionNumber: 2</span>
+            </div>
+          </div>
+
+          <div class="control-column">
+            <section aria-labelledby="state-title">
+              <div class="section-label">
+                <h3 id="state-title">State sequencer</h3>
+                <span>rows 0 to 8</span>
+              </div>
+              <div id="state-controls" class="state-controls"></div>
+            </section>
+
+            <section aria-labelledby="diagnostic-title">
+              <div class="section-label">
+                <h3 id="diagnostic-title">Cell diagnostics</h3>
+                <span>live</span>
+              </div>
+              <dl id="diagnostics" class="diagnostics">
+                <div><dt>State</dt><dd>loading</dd></div>
+                <div><dt>Cell</dt><dd>pending</dd></div>
+                <div><dt>Direction</dt><dd>neutral</dd></div>
+                <div><dt>Playback</dt><dd>pending</dd></div>
+              </dl>
+            </section>
+          </div>
+        </div>
+
+        <p id="live-status" class="visually-hidden" aria-live="polite">Loading Kiki</p>
+      </section>
+
+      <section class="scenario-section" aria-labelledby="scenario-title">
+        <div class="section-intro">
+          <p class="eyebrow">Example data</p>
+          <h2 id="scenario-title">Replay real Codex moments</h2>
+          <p>
+            Each scenario is loaded from a versioned JSON fixture. It drives the same
+            runtime API used by the controls, so examples double as executable behavior.
+          </p>
+        </div>
+        <div>
+          <ul id="scenario-list" class="scenario-list" aria-label="Example scenarios">
+            <li class="scenario-placeholder">Loading example sequences</li>
+          </ul>
+          <p id="scenario-status" class="scenario-status" aria-live="polite">Choose a scenario</p>
+        </div>
+      </section>
+
+      <section id="proof" class="proof-section" aria-labelledby="proof-title">
+        <div class="proof-lead">
+          <p class="eyebrow">No shell project</p>
+          <h2 id="proof-title">The visual is only one tested layer.</h2>
+        </div>
+        <ol class="proof-list">
+          <li>
+            <span>01</span>
+            <div><h3>Pixel contract</h3><p>Checks dimensions, all 74 occupied cells, 14 unused cells, alpha cleanup, clipping, and chroma residue.</p></div>
+          </li>
+          <li>
+            <span>02</span>
+            <div><h3>Reproducible release</h3><p>Builds the same byte-for-byte ZIP twice with fixed metadata and emits a SHA-256 checksum.</p></div>
+          </li>
+          <li>
+            <span>03</span>
+            <div><h3>Recoverable install</h3><p>Validates before writing, backs up an existing pet, stages atomically, and supports rollback without consuming the backup.</p></div>
+          </li>
+        </ol>
+      </section>
+
+      <section id="install" class="install-section" aria-labelledby="install-title">
+        <div>
+          <p class="eyebrow">Acceptance path</p>
+          <h2 id="install-title">Verify before you hatch.</h2>
+          <p>
+            Python 3.10 or newer and Pillow are the only runtime requirements.
+            The browser lab has no build dependency.
+          </p>
+        </div>
+        <div class="command-stack" aria-label="Installation commands">
+          <div><span>01</span><code>python -m pip install -r requirements.txt</code></div>
+          <div><span>02</span><code>python scripts/petlab.py validate pet --strict</code></div>
+          <div><span>03</span><code>python scripts/petlab.py install --source pet --dry-run</code></div>
+          <div><span>04</span><code>python scripts/petlab.py install --source pet</code></div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>Kiki character and derived art: CC BY-SA 4.0. Project code: MIT.</p>
+      <p>Built for transparent inspection, repair, and reuse.</p>
+    </footer>
+  </body>
+</html>

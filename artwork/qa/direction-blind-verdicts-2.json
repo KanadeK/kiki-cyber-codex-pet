@@ -1,0 +1,18 @@
+{
+  "pairs": [
+    {"pair": "horizontal-1", "A": "ambiguous", "B": "ambiguous", "reason": "Both faces read front-on; pupils and facial center show no definite lateral aim."},
+    {"pair": "horizontal-2", "A": "ambiguous", "B": "ambiguous", "reason": "Pupils appear near-centered in both cells, with no clear head turn or nose offset."},
+    {"pair": "horizontal-3", "A": "ambiguous", "B": "ambiguous", "reason": "Minor eye asymmetry is too subtle to establish a definite screen-left or screen-right gaze."},
+    {"pair": "horizontal-4", "A": "ambiguous", "B": "ambiguous", "reason": "Both retain a frontal face surface and lack a readable lateral pupil shift."},
+    {"pair": "horizontal-5", "A": "ambiguous", "B": "ambiguous", "reason": "Eyes and mouth remain approximately symmetric; neither lateral direction is definite."},
+    {"pair": "horizontal-6", "A": "ambiguous", "B": "ambiguous", "reason": "Any pupil displacement is too small at displayed size to support a lateral classification."},
+    {"pair": "horizontal-7", "A": "ambiguous", "B": "ambiguous", "reason": "Both cells read as forward-facing without a clear lateral aiming landmark."},
+    {"pair": "vertical-1", "A": "ambiguous", "B": "ambiguous", "reason": "Pupils and eyelids do not show a definite upward or downward aim at displayed size."},
+    {"pair": "vertical-2", "A": "ambiguous", "B": "ambiguous", "reason": "Both faces remain frontal, with no clearly readable vertical pupil displacement."},
+    {"pair": "vertical-3", "A": "ambiguous", "B": "ambiguous", "reason": "Eye placement is near-centered and no head pitch distinguishes up from down."},
+    {"pair": "vertical-4", "A": "ambiguous", "B": "ambiguous", "reason": "Neither eyelids nor pupils provide a definite vertical gaze cue."},
+    {"pair": "vertical-5", "A": "ambiguous", "B": "ambiguous", "reason": "Possible vertical eye differences are too subtle to classify without guessing."},
+    {"pair": "vertical-6", "A": "ambiguous", "B": "ambiguous", "reason": "Both cells lack a clear upward or downward head or pupil landmark."},
+    {"pair": "vertical-7", "A": "ambiguous", "B": "ambiguous", "reason": "The eyes read essentially forward; vertical direction is not definite at normal size."}
+  ]
+}

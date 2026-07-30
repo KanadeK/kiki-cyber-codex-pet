@@ -1,0 +1,64 @@
+[
+  {
+    "id": "first-contact",
+    "name": "First contact",
+    "description": "Kiki notices the user, checks the pointer, and waves.",
+    "steps": [
+      {
+        "state": "idle",
+        "caption": "Kiki waits in a calm neutral pose",
+        "durationMs": 1200
+      },
+      {
+        "state": "idle",
+        "look": [100, -100],
+        "caption": "Kiki follows activity in the upper-right quadrant",
+        "durationMs": 900
+      },
+      {
+        "state": "waving",
+        "caption": "Kiki sends a short greeting",
+        "durationMs": 1300
+      }
+    ]
+  },
+  {
+    "id": "deep-work",
+    "name": "Deep work",
+    "description": "An active task moves into a deliberate review.",
+    "steps": [
+      {
+        "state": "running",
+        "caption": "Kiki processes the task",
+        "durationMs": 2200
+      },
+      {
+        "state": "review",
+        "caption": "Kiki inspects the completed result",
+        "durationMs": 1800
+      }
+    ]
+  },
+  {
+    "id": "repair-loop",
+    "name": "Repair loop",
+    "description": "A failure becomes a request for help and then a recovery.",
+    "steps": [
+      {
+        "state": "failed",
+        "caption": "Kiki reports a visible failure state",
+        "durationMs": 1500
+      },
+      {
+        "state": "waiting",
+        "caption": "Kiki waits for approval or input",
+        "durationMs": 1600
+      },
+      {
+        "state": "waving",
+        "caption": "Kiki confirms that work can continue",
+        "durationMs": 1200
+      }
+    ]
+  }
+]

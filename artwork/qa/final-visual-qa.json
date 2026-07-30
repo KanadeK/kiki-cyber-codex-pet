@@ -1,0 +1,6 @@
+{
+  "ok": true,
+  "visual_qa": "pass",
+  "reviewer": "isolated-visual-worker",
+  "note": "Kiki remains visually consistent and artifact-free across all rows, the repaired jump clearly reads as crouch, takeoff, elevated apex, descent, and planted landing, and the validated 16-direction loop and preview motion are coherent."
+}
