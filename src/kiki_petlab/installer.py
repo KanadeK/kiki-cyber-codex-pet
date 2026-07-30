@@ -8,7 +8,7 @@ import shutil
 import tempfile
 import uuid
 from contextlib import contextmanager
-from datetime import UTC, datetime
+from datetime import datetime, timezone
 from pathlib import Path, PurePosixPath
 from typing import Iterator
 from zipfile import ZipFile
@@ -27,7 +27,7 @@ def default_codex_home() -> Path:
 
 
 def _timestamp() -> str:
-    return datetime.now(UTC).strftime("%Y%m%dT%H%M%S.%fZ")
+    return datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%S.%fZ")
 
 
 def _within(path: Path, root: Path) -> Path:
@@ -121,7 +121,10 @@ def _install_lock(pets_root: Path) -> Iterator[None]:
     try:
         with os.fdopen(descriptor, "w", encoding="utf-8", newline="\n") as handle:
             json.dump(
-                {"pid": os.getpid(), "createdAt": datetime.now(UTC).isoformat()},
+                {
+                    "pid": os.getpid(),
+                    "createdAt": datetime.now(timezone.utc).isoformat(),
+                },
                 handle,
             )
             handle.write("\n")

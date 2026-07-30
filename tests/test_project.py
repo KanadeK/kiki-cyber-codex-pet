@@ -2,7 +2,6 @@ from __future__ import annotations
 
 import json
 import re
-import tomllib
 import unittest
 from pathlib import Path
 
@@ -13,10 +12,15 @@ MARKDOWN_LINK = re.compile(r"\[[^\]]+\]\(([^)]+)\)")
 class ProjectContractTests(unittest.TestCase):
     def test_version_is_consistent(self) -> None:
         version = (ROOT / "VERSION").read_text(encoding="utf-8").strip()
-        project = tomllib.loads((ROOT / "pyproject.toml").read_text(encoding="utf-8"))
+        project_text = (ROOT / "pyproject.toml").read_text(encoding="utf-8")
+        project_version = re.search(
+            r'(?m)^version\s*=\s*"([^"]+)"\s*$',
+            project_text,
+        )
+        self.assertIsNotNone(project_version)
         citation = (ROOT / "CITATION.cff").read_text(encoding="utf-8")
         changelog = (ROOT / "CHANGELOG.md").read_text(encoding="utf-8")
-        self.assertEqual(version, project["project"]["version"])
+        self.assertEqual(version, project_version.group(1))
         self.assertIn(f"version: {version}", citation)
         self.assertIn(f"## {version} ", changelog)
 
