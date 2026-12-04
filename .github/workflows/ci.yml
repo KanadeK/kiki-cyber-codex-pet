@@ -62,7 +62,7 @@ jobs:
             --checksums "dist/SHA256SUMS" \
             --json
           python scripts/build_site.py --output dist/site
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         with:
           name: kiki-release-candidate
           path: |
